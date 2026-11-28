@@ -1,5 +1,7 @@
 # Module 2 — Query your library with the MyGPT API (20 min)
 
+Video: coming soon
+
 ## Objectives
 
 - Sign in to the MyGPT backend and call its REST API from Python.

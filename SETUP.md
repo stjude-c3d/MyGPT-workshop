@@ -16,13 +16,17 @@ These requirements are for running the models on your laptop (option A below).
 
 ## Choose where the models run
 
+MyGPT and this workshop are open to everyone. No St. Jude affiliation or account is
+required. Option B is an internal St. Jude convenience; outside participants should use
+option A or C.
+
 MyGPT needs an LLM and an embedding model. Pick **one** option and use it for the whole
 workshop: a library built with one embedding model can't be queried with another.
 
 | Option | Who it's for | LLM / embedding model | What you need |
 |---|---|---|---|
 | **A. Ollama on your laptop** (default) | Laptops that meet the requirements above | `llama3` / `nomic-embed-text` | Ollama installed and the models pulled (steps 1–3) |
-| **B. St. Jude Ollama server** | St. Jude employees whose laptop is below the requirements | `llama3` / `nomic-embed-text` on the shared server | The server URL from the instructors, and St. Jude Wi-Fi (or Cloudflare turned on when working from home). No Ollama or model downloads on your laptop |
+| **B. St. Jude Ollama server (internal)** | St. Jude employees whose laptop is below the requirements | `llama3` / `nomic-embed-text` on the shared server | The server URL from the instructors, and St. Jude Wi-Fi (or Cloudflare turned on when working from home). No Ollama or model downloads on your laptop |
 | **C. OpenAI API** | Everyone else whose laptop is below the requirements | `gpt-6-luna` / `text-embedding-3-small` | Your own OpenAI API key with API billing enabled. No Ollama or model downloads |
 
 Options B and C still run MyGPT (its UI, backend and database) in Docker on your laptop,

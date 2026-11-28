@@ -1,5 +1,7 @@
 # Module 4 — Recalibrate QRS, ARS and HI weights for your domain (20 min)
 
+Video: coming soon
+
 ## Objectives
 
 - Understand how MyGPT combines semantic, keyword and rerank signals into QRS and ARS,

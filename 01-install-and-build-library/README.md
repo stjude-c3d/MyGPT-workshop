@@ -1,5 +1,7 @@
 # Module 1 — Install MyGPT and build a library (30 min)
 
+Video: coming soon
+
 ## Objectives
 
 - Get MyGPT (UI, backend) running on your laptop, connected to your models: Ollama on
