@@ -1,5 +1,7 @@
 # Module 3 — Build an evaluation dataset from your library (30 min)
 
+Video: coming soon
+
 ## Objectives
 
 - Generate question/reference-answer pairs from your own documents.

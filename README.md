@@ -2,6 +2,9 @@
 
 *KIDS26 workshop · St. Jude Children's Research Hospital*
 
+**Open to everyone:** MyGPT and this workshop are public; no St. Jude affiliation or
+account is required.
+
 Hands-on workshop material for **MyGPT**, St. Jude's open-source, privacy-first
 retrieval-augmented generation (RAG) platform, presented at the KIDS26 conference.
 
@@ -11,6 +14,7 @@ connect it to an AI coding assistant through MCP.
 
 | Resource | Link |
 |---|---|
+| MyGPT website | <https://www.mydatamygpt.com/> |
 | MyGPT source | <https://github.com/stjude/MyGPT> |
 | MyGPT evaluation pipelines | <https://github.com/stjude/MyGPT-evaluations> |
 | Turing Way MCP server and skills (KIDS26 Team 20) | <https://github.com/stjude-biohackathon/KIDS26-Team20> |
@@ -83,9 +87,10 @@ your laptop
 ```
 
 If your laptop is below the requirements in [SETUP.md](SETUP.md#choose-where-the-models-run),
-the models run elsewhere instead: on the St. Jude Ollama server (option B, St. Jude
-employees) or through the OpenAI API (option C, your own key). MyGPT and JupyterLab
-stay on your laptop either way.
+the models run elsewhere instead: through the OpenAI API (option C, your own key), or
+on the **St. Jude-only Ollama server (option B, internal)** for St. Jude employees.
+Outside participants can use option A or C. MyGPT and JupyterLab stay on your laptop
+either way.
 
 Can't use Docker? See [Module 2 → Alternative: local Python](02-query-via-api/README.md#alternative-local-python).
 

@@ -1,5 +1,7 @@
 # Module 5 — MyGPT + Turing Way MCP server and skills for AI coding (20 min)
 
+Video: coming soon
+
 ## Objectives
 
 - Understand what an MCP server and an agent skill each add to an AI coding assistant.
